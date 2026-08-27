@@ -1,0 +1,31 @@
+:root {
+  --bg: #0e1116;
+  --bg-panel: #12161c;
+  --bg-modal: #151a21;
+  --bg-chip: rgba(238, 240, 242, 0.06);
+  --bg-card: rgba(14, 17, 22, 0.55);
+  --bg-box: rgba(238, 240, 242, 0.04);
+
+  --ink: #e9ecef;
+  --ink-body: #c6ccd2;
+  --ink-dim: #99a2ac;
+  --ink-faint: #626c76;
+
+  --hairline: rgba(238, 240, 242, 0.1);
+  --hairline-strong: rgba(238, 240, 242, 0.14);
+  --hairline-chip: rgba(238, 240, 242, 0.12);
+  --hairline-input: rgba(238, 240, 242, 0.22);
+
+  --gold: #d3b678;
+  --gold-hover: #e6cf9c;
+  --gold-grad: linear-gradient(120deg, #d9bd85, #b08c48);
+  --gold-ink: #171207;
+
+  --err: #d98a72;
+  --ok: #8fbf9f;
+
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-mono: ui-monospace, Menlo, monospace;
+
+  --maxw: 1240px;
+}
